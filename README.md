@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Eric 👋
 
-<!--
-**Meilocora/Meilocora** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm transitioning into software engineering with a background in engineering, technical project management and leadership.
 
-Here are some ideas to get you started:
+Currently, I'm pursuing a Master's degree in Practical Computer Science and building full-stack applications with a focus on mobile development, backend engineering and data-driven systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Project
+
+### TravelBuddy
+
+A full-stack mobile application for planning complex multi-stage journeys.
+
+**Frontend:** React Native · Expo · TypeScript · Firebase · Google Maps  
+**Backend:** Python · Flask · SQLAlchemy · PostgreSQL · JWT  
+**Quality:** pytest · Ruff · GitHub Actions
+
+- [TravelBuddy Frontend](https://github.com/Meilocora/TravelBuddy-frontend)
+- [TravelBuddy Backend](https://github.com/Meilocora/TravelBuddy-backend)
+
+## Technologies
+
+**Languages:** Python · TypeScript · JavaScript · SQL  
+**Frontend:** React Native · React · Expo  
+**Backend:** Flask · REST APIs · SQLAlchemy  
+**Tools:** Git · GitHub Actions · pytest · Ruff · Firebase
