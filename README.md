@@ -21,5 +21,5 @@ A full-stack mobile application for planning complex multi-stage journeys.
 
 **Languages:** Python · TypeScript · JavaScript · SQL  
 **Frontend:** React Native · React · Expo  
-**Backend:** Flask · REST APIs · SQLAlchemy · Docker  
-**Tools:** Git · GitHub Actions · pytest · Ruff · Firebase
+**Backend:** Flask · REST APIs · SQLAlchemy   
+**Tools:** Git · GitHub Actions · pytest · Ruff · Firebase · Docker
